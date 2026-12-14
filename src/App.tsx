@@ -181,7 +181,7 @@ export function App() {
         <header className="site-header">
           <button type="button" className="brand" onClick={() => { setWinOpen(false); setScreen('home'); }}>
             <BrandMark />
-            <span className="brand-words"><strong>Everything</strong><small>in its place<span className="brand-dot">.</span></small></span>
+            <span className="brand-words"><strong>Tidy Up</strong><small>Everything in its place<span className="brand-dot">.</span></small></span>
           </button>
           <div className="header-actions">
             {screen === 'play' ? (

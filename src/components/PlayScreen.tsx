@@ -471,7 +471,7 @@ export function PlayScreen({
           </div>
           <p className="panel-hint">{level.organizerDetail}</p>
           <div className="cabinet" id="cabinet" style={{ '--accent': level.accent, '--accent-deep': level.accentDeep } as CSSProperties}>
-            <div className="cabinet-lid"><span className="cabinet-badge">EIP <span>✳</span></span><span className="cabinet-screws" aria-hidden="true">⊙ ⊙</span></div>
+            <div className="cabinet-lid"><span className="cabinet-badge">TIDY <span>✳</span></span><span className="cabinet-screws" aria-hidden="true">⊙ ⊙</span></div>
             <div className="cabinet-interior">
               <div className="drawer-tabs" role="group" aria-label="Cabinet drawers">
                 {level.drawers.map((entry, index) => {

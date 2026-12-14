@@ -1,4 +1,4 @@
-# Tidy Up
+# Tidy Up: Everything in Its Place
 
 A cozy drag-and-drop game about putting things back where they belong.
 

@@ -101,6 +101,7 @@ svg { display: block; }
 .title-screen .title-progress,
 .title-screen .primary-button { position: relative; z-index: 1; }
 .title-screen h1 { max-width: none; margin-bottom: 28px; font-size: clamp(72px, 12vw, 128px); }
+.title-screen h1 .title-sub { display: block; margin-top: 10px; font-size: clamp(20px, 3.2vw, 36px); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: #2f6d58; }
 .title-progress { width: min(420px, 100%); margin-bottom: 22px; }
 .title-progress .title-progress-fill { transition: width 120ms linear; }
 .title-screen .primary-button:disabled { opacity: 0.55; box-shadow: none; transform: none; }

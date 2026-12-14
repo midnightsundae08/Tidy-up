@@ -23,7 +23,7 @@ export function TitleScreen({ onBegin }: { onBegin: () => void }) {
   const percent = Math.round(progress * 100);
 
   return (
-    <section className="screen title-screen" aria-label="Tidy Up">
+    <section className="screen title-screen" aria-label="Tidy Up: Everything in Its Place">
       <svg className="title-broom" viewBox="0 0 120 200" aria-hidden="true" focusable="false">
         <path d="M48 6v124" stroke="#a9763f" strokeWidth="9" strokeLinecap="round" />
         <path d="M46 8v120" stroke="#d9a86a" strokeWidth="2.5" strokeLinecap="round" />
@@ -32,7 +32,7 @@ export function TitleScreen({ onBegin }: { onBegin: () => void }) {
         <path d="M22 142l-6 48M34 142l-4 48M46 142v48M58 142l4 48M70 142l6 48" stroke="#c7a24d" strokeWidth="2.5" strokeLinecap="round" />
         <path d="M12 160h72" stroke="#9c7a2e" strokeWidth="2.5" strokeLinecap="round" />
       </svg>
-      <h1>Tidy Up</h1>
+      <h1>Tidy Up<small className="title-sub">Everything in Its Place</small></h1>
       <div className="title-progress">
         <div
           className="progress-track"

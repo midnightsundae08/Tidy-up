@@ -8,6 +8,7 @@ export type KeyValueStore = {
   setItem: (key: string, value: string) => void;
 };
 
+// The keys keep the game's original name so existing players' saves still load.
 const SAVE_V2 = 'everything-in-its-place-save-v2';
 const SAVE_V1 = 'everything-in-its-place-save-v1';
 
